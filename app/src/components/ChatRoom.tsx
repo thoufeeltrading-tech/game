@@ -51,7 +51,7 @@ export function ChatRoom({
       if (!audioContextRef.current) {
         audioContextRef.current = new AudioCtx();
       }
-      const ctx = audioContextRef.current;
+      const ctx = audioContextRef.current!;
       const oscillator = ctx.createOscillator();
       const gain = ctx.createGain();
       oscillator.type = 'square';
